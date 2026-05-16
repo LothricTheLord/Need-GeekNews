@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Página de reviews sobre séries e filmes do site Nerd & Geek News, com layout geek em azul, preto, branco e vermelho." />
+  <title>Reviews de Séries e Filmes | Nerd & Geek News</title>
+  <link rel="stylesheet" href="reviewstyle.css">
+</head>
+<body>
+  <div class="page">
+    <header class="header">
+      <a class="logo" href="index.html">NERD <span>&amp;</span> GEEK NEWS</a>
+      <nav class="nav" aria-label="Menu principal">
+        <a href="index.html">Home</a>
+        <a href="artigos.html">Artigos</a>
+        <a href="#filmes">Filmes</a>
+        <a href="#series">Séries</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="hero-content">
+        <span class="badge">Reviews Geek</span>
+        <h1>Reviews de séries e filmes para o público nerd</h1>
+        <p>
+          Uma página editorial para análises rápidas, notas, recomendações e opiniões sobre filmes,
+          séries, animações, fantasia, ficção científica e cultura pop.
+        </p>
+      </div>
+      <div class="hero-art" aria-hidden="true"></div>
+    </section>
+
+    <main class="content">
+      <div class="section-head">
+        <div>
+          <h2>Últimos reviews</h2>
+          <p>Layout no mesmo estilo do site: contraste forte, cards com pôsteres visuais em CSS, notas e categorias para organizar o conteúdo.</p>
+        </div>
+      </div>
+
+      <div class="filter-tabs" role="tablist" aria-label="Filtros de reviews">
+        <a class="active" href="#todos" role="tab" aria-selected="true">Todos</a>
+        <a href="#filmes" role="tab">Filmes</a>
+        <a href="#series" role="tab">Séries</a>
+        <a href="#scifi" role="tab">Sci-Fi</a>
+        <a href="#fantasia" role="tab">Fantasia</a>
+      </div>
+
+      <section class="featured-review" id="filmes" aria-label="Review em destaque">
+        <div class="featured-image" role="img" aria-label="Imagem abstrata de pôster para review de filme em destaque"></div>
+        <div class="featured-body">
+          <span class="category red">Review em destaque</span>
+          <h3>Filme sci-fi domina a semana com visual futurista</h3>
+          <p>
+            Uma análise especial sobre narrativa, efeitos visuais, ritmo, construção de mundo e impacto para fãs de ficção científica.
+            Use este bloco para destacar o review mais importante da semana.
+          </p>
+          <div class="rating" aria-label="Nota 9.2 de 10">
+            <span>★★★★★</span>
+            <strong>9.2/10</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="review-grid" id="todos" aria-label="Cards de reviews de séries e filmes">
+        <article class="review-card" id="scifi">
+          <div class="poster sci-fi" role="img" aria-label="Pôster abstrato de review de ficção científica"><span class="play"></span></div>
+          <div class="card-body">
+            <div class="meta"><span class="category">Filme</span><span class="stars">★★★★☆</span></div>
+            <h3>Review de filme sci-fi</h3>
+            <p>Uma análise sobre atmosfera futurista, tecnologia, roteiro e cenas de ação para fãs de universos espaciais.</p>
+            <a class="read-more" href="#">Ler review</a>
+          </div>
+        </article>
+
+        <article class="review-card" id="fantasia">
+          <div class="poster fantasy" role="img" aria-label="Pôster abstrato de review de fantasia épica"><span class="play"></span></div>
+          <div class="card-body">
+            <div class="meta"><span class="category red">Série</span><span class="stars">★★★★★</span></div>
+            <h3>Série de fantasia épica</h3>
+            <p>Review focado em personagens, batalhas, reinos, criaturas e evolução da temporada para maratonar.</p>
+            <a class="read-more" href="#">Ler review</a>
+          </div>
+        </article>
+
+        <article class="review-card">
+          <div class="poster superhero" role="img" aria-label="Pôster abstrato de review de filme de herói"><span class="play"></span></div>
+          <div class="card-body">
+            <div class="meta"><span class="category">Filme</span><span class="stars">★★★☆☆</span></div>
+            <h3>Filme de herói em análise</h3>
+            <p>Opinião sobre cenas de ação, vilão, conexão com o universo geek e pontos fortes da produção.</p>
+            <a class="read-more" href="#">Ler review</a>
+          </div>
+        </article>
+
+        <article class="review-card" id="series">
+          <div class="poster series" role="img" aria-label="Pôster abstrato de review de série geek"><span class="play"></span></div>
+          <div class="card-body">
+            <div class="meta"><span class="category red">Série</span><span class="stars">★★★★☆</span></div>
+            <h3>Série geek da semana</h3>
+            <p>Resumo crítico sobre ritmo dos episódios, mistérios, referências nerds e potencial para próxima temporada.</p>
+            <a class="read-more" href="#">Ler review</a>
+          </div>
+        </article>
+
+        <article class="review-card">
+          <div class="poster animation" role="img" aria-label="Pôster abstrato de review de animação nerd"><span class="play"></span></div>
+          <div class="card-body">
+            <div class="meta"><span class="category">Animação</span><span class="stars">★★★★★</span></div>
+            <h3>Animação nerd recomendada</h3>
+            <p>Análise sobre estilo visual, trilha sonora, aventura e elementos que agradam fãs de cultura pop.</p>
+            <a class="read-more" href="#">Ler review</a>
+          </div>
+        </article>
+
+        <article class="review-card">
+          <div class="poster horror" role="img" aria-label="Pôster abstrato de review de terror cósmico"><span class="play"></span></div>
+          <div class="card-body">
+            <div class="meta"><span class="category red">Terror</span><span class="stars">★★★★☆</span></div>
+            <h3>Terror cósmico em destaque</h3>
+            <p>Review sobre suspense, criaturas, mistério e clima sombrio para quem gosta de histórias intensas.</p>
+            <a class="read-more" href="#">Ler review</a>
+          </div>
+        </article>
+      </section>
+
+      <section class="scoreboard" aria-label="Resumo de métricas da página de reviews">
+        <div class="score-item"><strong>9.2</strong><span>Melhor nota</span></div>
+        <div class="score-item"><strong>6</strong><span>Reviews recentes</span></div>
+        <div class="score-item"><strong>3</strong><span>Categorias principais</span></div>
+        <div class="score-item"><strong>100%</strong><span>Estilo geek</span></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>&copy; 2026 Nerd &amp; Geek News</span>
+      <span>Reviews • Filmes • Séries • Sci-Fi • Fantasia</span>
+    </footer>
+  </div>
+</body>
+</html>
